@@ -1,0 +1,8 @@
+build/
+*.xcodeproj
+Payload/
+*.ipa
+.DS_Store
+__pycache__/
+App/Info.plist
+Keyboard/Info.plist

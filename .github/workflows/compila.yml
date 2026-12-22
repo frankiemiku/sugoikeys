@@ -1,0 +1,52 @@
+name: Compila
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ipa:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Genera il progetto Xcode
+        run: |
+          brew install xcodegen
+          xcodegen generate
+
+      - name: Compila senza firma (la firma la fa SideStore sul telefono)
+        run: |
+          xcodebuild \
+            -project SugoiKeys.xcodeproj \
+            -target SugoiKeys \
+            -configuration Release \
+            -sdk iphoneos \
+            SYMROOT="$PWD/build" \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build
+
+      - name: Crea il file .ipa
+        run: |
+          mkdir Payload
+          cp -R build/Release-iphoneos/SugoiKeys.app Payload/
+          ls -R Payload/SugoiKeys.app/PlugIns | head -20
+          zip -qry SugoiKeys.ipa Payload
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SugoiKeys
+          path: SugoiKeys.ipa
+
+      - name: Pubblica la versione
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: SugoiKeys.ipa
