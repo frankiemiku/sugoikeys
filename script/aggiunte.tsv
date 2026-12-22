@@ -1,0 +1,430 @@
+# Aggiunte al dizionario, scritte a mano: vengono prima delle traduzioni del Wiktionary.
+# italiano<TAB>scrittura<TAB>kana<TAB>romaji. Una parola italiana senza traduzione: solo la prima colonna.
+# Le chiavi con lo spazio sono frasi: la tastiera le riconosce guardando le ultime parole scritte.
+
+# Saluti e frasi di tutti i giorni: la tastiera le riconosce intere, non parola per parola
+ciao	こんにちは	こんにちは	konnichi wa
+ciao	じゃあね	じゃあね	jā ne
+ciao	バイバイ	バイバイ	baibai
+salve	こんにちは	こんにちは	konnichi wa
+buongiorno	おはよう	おはよう	ohayō
+buongiorno	おはようございます	おはようございます	ohayō gozaimasu
+buongiorno	こんにちは	こんにちは	konnichi wa
+buon giorno	おはよう	おはよう	ohayō
+buon giorno	おはようございます	おはようございます	ohayō gozaimasu
+buonasera	こんばんは	こんばんは	konban wa
+buona sera	こんばんは	こんばんは	konban wa
+buonanotte	おやすみ	おやすみ	oyasumi
+buonanotte	おやすみなさい	おやすみなさい	oyasumi nasai
+buona notte	おやすみ	おやすみ	oyasumi
+buona notte	おやすみなさい	おやすみなさい	oyasumi nasai
+come va	元気	げんき	genki
+come va	調子どう	ちょうしどう	chōshi dō
+come stai	元気	げんき	genki
+come stai	元気ですか	げんきですか	genki desu ka
+come state	元気	げんき	genki
+come state	お元気ですか	おげんきですか	o-genki desu ka
+tutto bene	大丈夫	だいじょうぶ	daijōbu
+tutto bene	元気だよ	げんきだよ	genki da yo
+sto bene	元気です	げんきです	genki desu
+sto bene	元気だよ	げんきだよ	genki da yo
+va bene	いいよ	いいよ	ii yo
+va bene	大丈夫	だいじょうぶ	daijōbu
+va bene	オッケー	オッケー	okkē
+d'accordo	分かった	わかった	wakatta
+d'accordo	了解	りょうかい	ryōkai
+ti amo	愛してる	あいしてる	aishiteru
+ti amo	大好き	だいすき	daisuki
+ti voglio bene	大好き	だいすき	daisuki
+ti odio	大嫌い	だいきらい	daikirai
+mi piace	好き	すき	suki
+non mi piace	好きじゃない	すきじゃない	suki ja nai
+non lo so	分からない	わからない	wakaranai
+non lo so	知らない	しらない	shiranai
+non capisco	分からない	わからない	wakaranai
+lo so	知ってる	しってる	shitteru
+a domani	また明日	またあした	mata ashita
+a dopo	また後で	またあとで	mata ato de
+ci vediamo	またね	またね	mata ne
+grazie mille	どうもありがとう	どうもありがとう	dōmo arigatō
+grazie mille	ありがとうございます	ありがとうございます	arigatō gozaimasu
+di niente	どういたしまして	どういたしまして	dō itashimashite
+mi dispiace	ごめんなさい	ごめんなさい	gomen nasai
+mi dispiace	すみません	すみません	sumimasen
+per favore	お願いします	おねがいします	onegai shimasu
+per favore	お願い	おねがい	onegai
+piacere	はじめまして	はじめまして	hajimemashite
+piacere	よろしく	よろしく	yoroshiku
+buon appetito	いただきます	いただきます	itadakimasu
+ho fame	お腹空いた	おなかすいた	onaka suita
+ho sonno	眠い	ねむい	nemui
+sono stanco	疲れた	つかれた	tsukareta
+sono stanca	疲れた	つかれた	tsukareta
+che noia	暇	ひま	hima
+che noia	つまらない	つまらない	tsumaranai
+non importa	気にしないで	きにしないで	ki ni shinaide
+non importa	大丈夫	だいじょうぶ	daijōbu
+hai ragione	その通り	そのとおり	sono tōri
+non vedo l'ora	楽しみ	たのしみ	tanoshimi
+in bocca al lupo	頑張って	がんばって	ganbatte
+ce la puoi fare	頑張って	がんばって	ganbatte
+come ti chiami	お名前は	おなまえは	o-namae wa
+mi chiamo	私の名前は	わたしのなまえは	watashi no namae wa
+quanti anni hai	何歳	なんさい	nansai
+dove sei	どこにいる	どこにいる	doko ni iru
+che fai	何してる	なにしてる	nani shiteru
+cosa fai	何してる	なにしてる	nani shiteru
+che ore sono	今何時	いまなんじ	ima nanji
+bentornato	おかえり	おかえり	okaeri
+bentornata	おかえり	おかえり	okaeri
+sono a casa	ただいま	ただいま	tadaima
+buon compleanno	お誕生日おめでとう	おたんじょうびおめでとう	o-tanjōbi omedetō
+buon anno	あけましておめでとう	あけましておめでとう	akemashite omedetō
+buon natale	メリークリスマス	メリークリスマス	merī kurisumasu
+auguri	おめでとう	おめでとう	omedetō
+che carino	かわいい	かわいい	kawaii
+che carina	かわいい	かわいい	kawaii
+che figata	ヤバい	やばい	yabai
+che figata	最高	さいこう	saikō
+
+# Slang italiano da chat
+ahah	ｗｗｗ	ｗｗｗ	www
+ahah	笑	わら	wara
+ahah	草	くさ	kusa
+lol	ｗｗｗ	ｗｗｗ	www
+lol	笑	わら	wara
+lol	草	くさ	kusa
+xd	ｗｗｗ	ｗｗｗ	www
+xd	笑	わら	wara
+lmao	草	くさ	kusa
+lmao	ｗｗｗ	ｗｗｗ	www
+figo	かっこいい	かっこいい	kakkoii
+figo	イケてる	いけてる	iketeru
+figo	ヤバい	やばい	yabai
+figa	かっこいい	かっこいい	kakkoii
+figa	イケてる	いけてる	iketeru
+figata	ヤバい	やばい	yabai
+figata	最高	さいこう	saikō
+figata	神	かみ	kami
+wow	すごい	すごい	sugoi
+wow	ヤバい	やばい	yabai
+wow	マジか	まじか	majika
+omg	マジか	まじか	majika
+omg	うそ	うそ	uso
+omg	ヤバい	やばい	yabai
+oddio	マジか	まじか	majika
+oddio	うそ	うそ	uso
+cringe	痛い	いたい	itai
+cringe	寒い	さむい	samui
+piango	ぴえん	ぴえん	pien
+piango	泣いてる	ないてる	naiteru
+uffa	もう	もう	mō
+uffa	はぁ	はぁ	hā
+boh	さあ	さあ	sā
+boh	分からん	わからん	wakaran
+evvai	やった	やった	yatta
+yay	やった	やった	yatta
+tvb	大好き	だいすき	daisuki
+tvtb	大好き	だいすき	daisuki
+nerd	オタク	おたく	otaku
+nerd	陰キャ	いんきゃ	inkya
+bias	推し	おし	oshi
+nostalgico	懐かしい	なつかしい	natsukashii
+nostalgico	エモい	えもい	emoi
+emo	エモい	えもい	emoi
+chill	チル	ちる	chiru
+chill	まったり	まったり	mattari
+
+# Romaji: chi scrive la parola giapponese in lettere vede subito kana e kanji
+www	ｗｗｗ	ｗｗｗ	www
+www	草	くさ	kusa
+wara	笑	わら	wara
+kusa	草	くさ	kusa
+kawaii	かわいい	かわいい	kawaii
+kawaii	可愛い	かわいい	kawaii
+sugoi	すごい	すごい	sugoi
+sugoi	凄い	すごい	sugoi
+yabai	ヤバい	やばい	yabai
+maji	マジ	まじ	maji
+maji	マジで	まじで	maji de
+gachi	ガチ	がち	gachi
+emoi	エモい	えもい	emoi
+pien	ぴえん	ぴえん	pien
+oshi	推し	おし	oshi
+tetoi	てぇてぇ	てぇてぇ	tētē
+toutoi	尊い	とうとい	tōtoi
+totoi	尊い	とうとい	tōtoi
+ukeru	ウケる	うける	ukeru
+inkya	陰キャ	いんきゃ	inkya
+yokya	陽キャ	ようきゃ	yōkya
+youkya	陽キャ	ようきゃ	yōkya
+riajuu	リア充	りあじゅう	riajū
+riaju	リア充	りあじゅう	riajū
+ryo	りょ	りょ	ryo
+ryo	了解	りょうかい	ryōkai
+otsu	おつ	おつ	otsu
+otsu	お疲れ	おつかれ	otsukare
+otsukare	お疲れ様	おつかれさま	otsukaresama
+otsukare	お疲れ	おつかれ	otsukare
+baka	バカ	ばか	baka
+baka	馬鹿	ばか	baka
+nani	何	なに	nani
+nani	なに	なに	nani
+senpai	先輩	せんぱい	senpai
+sensei	先生	せんせい	sensei
+chan	ちゃん	ちゃん	chan
+kun	くん	くん	kun
+kun	君	くん	kun
+san	さん	さん	san
+sama	様	さま	sama
+desu	です	です	desu
+arigato	ありがとう	ありがとう	arigatō
+arigatou	ありがとう	ありがとう	arigatō
+daisuki	大好き	だいすき	daisuki
+nya	にゃ	にゃ	nya
+nya	にゃー	にゃー	nyā
+uwu	ｕｗｕ	ｕｗｕ	uwu
+ganbatte	頑張って	がんばって	ganbatte
+itadakimasu	いただきます	いただきます	itadakimasu
+ohayo	おはよう	おはよう	ohayō
+oyasumi	おやすみ	おやすみ	oyasumi
+konnichiwa	こんにちは	こんにちは	konnichi wa
+
+# Otaku, weeb e sottoculture di Harajuku
+otaku	オタク	おたく	otaku
+weeb	海外オタク	かいがいおたく	kaigai otaku
+weeb	オタク	おたく	otaku
+anime	アニメ	あにめ	anime
+anime	魂	たましい	tamashii
+manga	漫画	まんが	manga
+manga	マンガ	まんが	manga
+cosplay	コスプレ	こすぷれ	kosupure
+cosplayer	コスプレイヤー	こすぷれいやー	kosupureiyā
+cosplayer	レイヤー	れいやー	reiyā
+idol	アイドル	あいどる	aidoru
+vocaloid	ボカロ	ぼかろ	bokaro
+vocaloid	ボーカロイド	ぼーかろいど	bōkaroido
+waifu	嫁	よめ	yome
+waifu	俺の嫁	おれのよめ	ore no yome
+moe	萌え	もえ	moe
+fandom	沼	ぬま	numa
+fandom	ファンダム	ふぁんだむ	fandamu
+merch	グッズ	ぐっず	guzzu
+gacha	ガチャ	がちゃ	gacha
+harajuku	原宿	はらじゅく	harajuku
+jirai	地雷系	じらいけい	jirai-kei
+jirai	地雷	じらい	jirai
+jiraikei	地雷系	じらいけい	jirai-kei
+jirai kei	地雷系	じらいけい	jirai-kei
+ryosangata	量産型	りょうさんがた	ryōsan-gata
+ryousangata	量産型	りょうさんがた	ryōsan-gata
+yumekawaii	ゆめかわいい	ゆめかわいい	yume kawaii
+yume kawaii	ゆめかわいい	ゆめかわいい	yume kawaii
+yamikawaii	病みかわいい	やみかわいい	yami kawaii
+yami kawaii	病みかわいい	やみかわいい	yami kawaii
+menhera	メンヘラ	めんへら	menhera
+gyaru	ギャル	ぎゃる	gyaru
+lolita	ロリータ	ろりーた	rorīta
+decora	デコラ	でこら	dekora
+fairy kei	フェアリー系	ふぇありーけい	fearī-kei
+visual kei	ヴィジュアル系	ゔぃじゅあるけい	vijuaru-kei
+kei	系	けい	kei
+subcultura	サブカル	さぶかる	sabukaru
+sottocultura	サブカル	さぶかる	sabukaru
+purikura	プリクラ	ぷりくら	purikura
+
+# Parole italiane comuni: la prima traduzione deve essere quella che si usa davvero
+gatto	猫	ねこ	neko
+di	の	の	no
+di	から	から	kara
+a	に	に	ni
+a	へ	へ	e
+al	に	に	ni
+alla	に	に	ni
+del	の	の	no
+della	の	の	no
+per	ために	ために	tame ni
+per	に	に	ni
+mi	私	わたし	watashi
+mi	自分	じぶん	jibun
+si	はい	はい	hai
+si	うん	うん	un
+sì	はい	はい	hai
+sì	うん	うん	un
+cosa	何	なに	nani
+cosa	物	もの	mono
+bene	いい	いい	ii
+bene	良く	よく	yoku
+bene	元気	げんき	genki
+io	私	わたし	watashi
+io	僕	ぼく	boku
+tu	君	きみ	kimi
+tu	あなた	あなた	anata
+lei	彼女	かのじょ	kanojo
+lei	あなた	あなた	anata
+tuo	君の	きみの	kimi no
+tuo	あなたの	あなたの	anata no
+tua	君の	きみの	kimi no
+tua	あなたの	あなたの	anata no
+tuoi	君の	きみの	kimi no
+tuoi	あなたの	あなたの	anata no
+tue	君の	きみの	kimi no
+tue	あなたの	あなたの	anata no
+suo	彼の	かれの	kare no
+suo	彼女の	かのじょの	kanojo no
+sua	彼の	かれの	kare no
+sua	彼女の	かのじょの	kanojo no
+suoi	彼の	かれの	kare no
+suoi	彼女の	かのじょの	kanojo no
+sue	彼の	かれの	kare no
+sue	彼女の	かのじょの	kanojo no
+so	知ってる	しってる	shitteru
+so	分かる	わかる	wakaru
+sai	知ってる	しってる	shitteru
+sai	分かる	わかる	wakaru
+ora	今	いま	ima
+ora	時間	じかん	jikan
+adesso	今	いま	ima
+era	だった	だった	datta
+era	時代	じだい	jidai
+detto	言った	いった	itta
+così	そう	そう	sō
+così	こう	こう	kō
+così	こんなに	こんなに	konna ni
+su	上に	うえに	ue ni
+su	について	について	ni tsuite
+vero	本当	ほんとう	hontō
+vero	本当の	ほんとうの	hontō no
+po	少し	すこし	sukoshi
+po	ちょっと	ちょっと	chotto
+credo	思う	おもう	omou
+credo	信じる	しんじる	shinjiru
+vita	命	いのち	inochi
+vita	人生	じんせい	jinsei
+quanto	どのくらい	どのくらい	dono kurai
+quanto	いくら	いくら	ikura
+visto	見た	みた	mita
+cazzo	くそ	くそ	kuso
+cazzo	ちくしょう	ちくしょう	chikushō
+dai	ほら	ほら	hora
+dai	頑張って	がんばって	ganbatte
+dai	さあ	さあ	sā
+vai	行って	いって	itte
+vai	頑張れ	がんばれ	ganbare
+già	もう	もう	mō
+già	既に	すでに	sude ni
+male	悪い	わるい	warui
+male	痛い	いたい	itai
+male	病気	びょうき	byōki
+giusto	正しい	ただしい	tadashii
+giusto	その通り	そのとおり	sono tōri
+tipo	みたいな	みたいな	mitai na
+tipo	種類	しゅるい	shurui
+sicuro	確か	たしか	tashika
+sicuro	勿論	もちろん	mochiron
+stare	いる	いる	iru
+basta	もういい	もういい	mō ii
+basta	十分	じゅうぶん	jūbun
+ragazzo	男の子	おとこのこ	otoko no ko
+ragazzo	彼氏	かれし	kareshi
+sentito	聞いた	きいた	kiita
+ah	ああ	ああ	ā
+ah	はあ	はあ	hā
+tesoro	宝物	たからもの	takaramono
+tesoro	ダーリン	だーりん	dārin
+scusa	ごめん	ごめん	gomen
+scusa	すみません	すみません	sumimasen
+scusa	ごめんなさい	ごめんなさい	gomen nasai
+pronto	もしもし	もしもし	moshimoshi
+pronto	準備できた	じゅんびできた	junbi dekita
+meno	少ない	すくない	sukunai
+meno	マイナス	まいなす	mainasu
+piano	ゆっくり	ゆっくり	yukkuri
+piano	ピアノ	ぴあの	piano
+piano	階	かい	kai
+figlia	娘	むすめ	musume
+finito	終わった	おわった	owatta
+passato	過去	かこ	kako
+magari	かも	かも	kamo
+magari	いいな	いいな	ii na
+proprio	本当に	ほんとうに	hontō ni
+proprio	まさに	まさに	masa ni
+certo	もちろん	もちろん	mochiron
+certo	確か	たしか	tashika
+quindi	だから	だから	dakara
+quindi	それで	それで	sorede
+allora	じゃあ	じゃあ	jā
+allora	それじゃ	それじゃ	sore ja
+beh	まあ	まあ	mā
+beh	うーん	うーん	ūn
+più	もっと	もっと	motto
+nessuno	誰も	だれも	daremo
+niente	何も	なにも	nanimo
+niente	別に	べつに	betsu ni
+niente	何でもない	なんでもない	nandemonai
+qualcosa	何か	なにか	nanika
+ancora	まだ	まだ	mada
+ancora	もう一度	もういちど	mō ichido
+ancora	また	また	mata
+volta	回	かい	kai
+volta	度	ど	do
+dopo	後で	あとで	ato de
+dopo	その後	そのあと	sono ato
+uomo	男	おとこ	otoko
+uomo	人	ひと	hito
+se	もし	もし	moshi
+se	か	か	ka
+molto	とても	とても	totemo
+molto	たくさん	たくさん	takusan
+solo	だけ	だけ	dake
+solo	一人	ひとり	hitori
+fare	する	する	suru
+fare	作る	つくる	tsukuru
+fare	やる	やる	yaru
+prima	前に	まえに	mae ni
+prima	最初に	さいしょに	saisho ni
+amico	友達	ともだち	tomodachi
+amico	友人	ゆうじん	yūjin
+amica	友達	ともだち	tomodachi
+amica	友人	ゆうじん	yūjin
+famiglia	家族	かぞく	kazoku
+famiglia	家庭	かてい	katei
+prendere	取る	とる	toru
+aiuto	助けて	たすけて	tasukete
+aiuto	手伝い	てつだい	tetsudai
+ok	オッケー	おっけー	okkē
+ok	了解	りょうかい	ryōkai
+ok	分かった	わかった	wakatta
+okay	オッケー	おっけー	okkē
+okay	了解	りょうかい	ryōkai
+
+# Parole normali che nel Wiktionary hanno anche un senso volgare: qui solo quello di tutti i giorni
+venire	来る	くる	kuru
+venire	いらっしゃる	いらっしゃる	irassharu
+bambola	人形	にんぎょう	ningyō
+bambola	ドール	どーる	dōru
+casino	めちゃくちゃ	めちゃくちゃ	mechakucha
+casino	大騒ぎ	おおさわぎ	ōsawagi
+casino	カジノ	かじの	kajino
+gay	ゲイ	げい	gei
+lesbica	レズビアン	れずびあん	rezubian
+uccello	鳥	とり	tori
+passera	スズメ	すずめ	suzume
+pompa	ポンプ	ぽんぷ	ponpu
+sega	のこぎり	のこぎり	nokogiri
+squillo	着信	ちゃくしん	chakushin
+seno	胸	むね	mune
+sesso	性別	せいべつ	seibetsu
+sesso	セックス	せっくす	sekkusu
+
+# Articoli: in giapponese non ci sono, la tastiera li conosce ma non li traduce
+il
+lo
+la
+i
+gli
+le
+l'
+un
+una
+un'
